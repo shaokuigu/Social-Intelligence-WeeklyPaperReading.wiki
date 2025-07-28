@@ -26,6 +26,32 @@ Takeaways
 
 2、实验部分设计了对前文论点进行印证的实验内容。
 
+# Reading Log 2025
+
+### Zhangtao Cheng, Jienan Zhang, Xovee Xu, Goce Trajcevski, Ting Zhong, Fan Zhou. Retrieval-Augmented Hypergraph for Multimodal Social Media Popularity Prediction. KDD'24.
+
+介绍人：郝新丽
+日期：2025/07/21
+
+主要内容：
+
+本文构建了检索增强超图模型来提高多模态社交媒体流行度预测的准确性。首先构建多模态知识库，包括历史UGC的图文数据和“aspect信息”，比如用户、类别、话题等；基于aspect信息，检索与目标UGC相似的历史内容；接着构建超图结构，将目标UGC与检索结果用共享的aspect信息构建为超图，挖掘高阶关系；引入多模态超图Transformer，将检索到的上下文信息传播到目标UGC；最后使用注意力机制融合图像、文本和用户信息，最终用于流行度预测。
+
+问题讨论：
+
+1、不通单一模态的超图的节点是否相同？
+作者首先构建了多模态超图，每个节点是UGC的Visual模态和Textual模态的信息表示，单一模态超图由多模态超图转化而得，因此单一模态超图只包含该模态的信息表示，即Visual模态超图的节点只包含Visual信息，Textual模态超图的节点只包含Textual信息。
+
+2、论文中提到的流行度是怎么评估的？
+对于SMPD和ICIP数据集，他们都是通过帖子的浏览量来计算流行度；WeChat数据集通过帖子的转赞评数来计算流行度。
+
+Takeaways：
+
+1、在图结构上应用Transformer，使得节点可以学习相邻节点知识；
+
+2、使用超图挖掘节点与节点间的高阶关系。
+
+
 ### Nguyen T, Luu A T. Contrastive learning for neural topic model[J]. Advances in neural information processing systems, 2021, 34: 11974-11986.
 
 介绍人：江晓杰
@@ -51,4 +77,3 @@ Takeaways
 2、通过自适应的参数β(triangle scheduling)，控制负样本对于训练的影响。
 
 3、对于正负样本的构建采用了Word-based Sampling Strategy。
-# Reading Log 2025
