@@ -26,4 +26,29 @@ Takeaways
 
 2、实验部分设计了对前文论点进行印证的实验内容。
 
+### Nguyen T, Luu A T. Contrastive learning for neural topic model[J]. Advances in neural information processing systems, 2021, 34: 11974-11986.
+
+介绍人：江晓杰
+日期：2025/07/28
+
+主要内容
+
+本文通过基于心理学中的观点：人们在区分文档时更依赖于主题一致性，因此对于正样本的联合比对负样本的区分更重要，从而提出对比学习方法，通过在基于VAE的传统NTM模型中引入对比学习方法，提高主题建模效果。
+
+问题讨论：
+
+1、对比学习中的正负样本是如何得到的？
+作者采用了word-based sampling strategy得到正负样本，通过计算原始文档中关于词汇表的tf-idf值，选取k个tf-idf值最大的词汇，将其权重替换为重构样本中对应词汇的权重得到负样本，选取k个tf-idf值最小的词汇，将其权重替换为重构样本中对应词汇的权重得到正样本。
+
+2、如何控制负样本在训练中的权重？
+作者通过在损失函数中对比学习损失项中，在负样本分量上乘以系数β，通过β去控制负样本的权重，beta在整体训练过程中采用triangle adaptive scheduling的方法控制不同训练阶段中负样本的比重。
+
+
+Takeaways
+
+1、将对比学习应用于传统的VAE神经主题模型，VAE的重构损失和KL散度与对比学习的加权对比损失联合优化。
+
+2、通过自适应的参数β(triangle scheduling)，控制负样本对于训练的影响。
+
+3、对于正负样本的构建采用了Word-based Sampling Strategy。
 # Reading Log 2025
