@@ -77,3 +77,23 @@ Takeaways
 2、通过自适应的参数β(triangle scheduling)，控制负样本对于训练的影响。
 
 3、对于正负样本的构建采用了Word-based Sampling Strategy。
+
+### Yang Y, Wu L, Wang Z, et al. Graph bottlenecked social recommendation[C]//Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining. 2024: 3853-3862.
+
+介绍人：汤文泰 日期：2025/08/18
+
+主要内容：
+
+本文提出了GBSR（Graph-based Social Recommendation with preference-guided denoising）框架，旨在解决基于图的社交推荐中社交网络存在噪声的问题，以增强社交推荐的鲁棒性和准确性。首先，GBSR不依赖特定的基于图的社交推荐器，是一个灵活的去噪框架；其核心思路是将信息瓶颈原理引入图去噪，通过计算社交关系置信度，生成去噪后的社交图S'；同时，采用InfoNCE对比学习最大化推荐目标R与用户嵌入U、物品嵌入V、去噪社交图S'的互信息I(R ; U, V, S')，保留关键推荐信息，利用HSIC核方法最小化去噪社交图S'与原始社交图S的互信息I(S'; S)，过滤冗余噪声；并结合BPR损失优化用户-物品偏好排序，通过总损失函数联合优化，实现端到端训练。
+
+问题讨论：
+
+1、GBSR中最大化中的G符号表示是？是模型的表示，上述公式中表示的是GCN。
+
+2、GBSR的社交关系置信度是如何计算的？社交关系置信度通过MLP（多层感知机）计算，基于用户的交互偏好等信息推断社交关系的可靠性，高分表示关系更可靠，能真实反映用户偏好关联，是生成去噪社交图S'的核心依据。
+
+Takeaways：
+
+1、将信息瓶颈原理应用于图去噪，可有效过滤社交网络中的冗余关系，提升推荐模型性能；
+
+2、通过对比学习和核方法等技术实现互信息的优化，能在保留关键信息的同时去除噪声，为社交推荐提供了可靠的去噪框架。
