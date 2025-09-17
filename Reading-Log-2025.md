@@ -98,6 +98,25 @@ Takeaways：
 
 2、通过对比学习和核方法等技术实现互信息的优化，能在保留关键信息的同时去除噪声，为社交推荐提供了可靠的去噪框架。
 
+### Kentaro Miyake, Hiroyoshi Ito, Christos Faloutsos, Hirotomo Matsumoto, and Atsuyuki Morishima. 2024. NETEVOLVE: Social Network Forecasting using Multi-Agent Reinforcement Learning with Interpretable Features. In Proceedings of the ACM Web Conference 2024 (WWW '24). Association for Computing Machinery, New York, NY, USA, 2542–2551.
+
+介绍人：郝新丽 日期：2025/08/25
+
+主要内容：
+本文提出了一个名为 NetEvolve 的新型多智能体强化学习（MARL）方法，旨在预测社交网络中节点连接关系的未来变化。 与传统的黑箱模型不同，NetEvolve 通过引入可解释的特征（如“同质性奖励”和“连接成本”）来增强模型的透明度和可解释性。 该方法基于多智能体仿真进行预测，并在多个真实世界社交网络数据集上展示了其在预测精度和可解释性方面的优势。
+
+问题讨论：
+1. 现有社交网络预测方法面临哪些问题？现有的方法通常依赖于大量潜在特征，这些特征与社交网络演化的基本概念（如同质性和传递性）缺乏直接联系，从而导致模型的预测结果缺乏可解释性。
+
+2. 如何平衡可解释性和预测精度？NetEvolve 通过引入“同质性奖励”和“连接成本”等可解释特征，增强了模型的透明度，虽然增加了可解释性，但仍然能够保持较高的预测精度。如何在保持高精度的同时确保模型的可解释性，是该方法的重要优势之一。
+
+Takeaways：
+1. 可解释性增强：通过可解释特征，NetEvolve 使得社交网络预测模型更加透明，便于分析和理解。
+
+2. 多智能体仿真：采用多智能体仿真方法，模拟节点间复杂的交互和网络演化过程。
+
+3. 性能优势：在多个真实世界社交网络数据集上的实验表明，NetEvolve 在预测精度和可解释性上优于现有方法。
+
 ### Xu J, Wang C, Wu C, et al. Multi-behavior self-supervised learning for recommendation[C]//Proceedings of the 46th international ACM SIGIR conference on research and development in information retrieval. 2023: 496-505.
 
 介绍人：汤文泰 日期：2025/09/09
