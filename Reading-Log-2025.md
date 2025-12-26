@@ -139,6 +139,30 @@ Takeaways：
 
 3、通过梯度混合处理的定制化优化策略，可自适应平衡自监督学习任务与主监督推荐任务的优化过程，解决了二者间的优化失衡问题
 
+
+### Heng Er Metilda Chee, Jiayin Wang, Zhiqiang Guo, Weizhi Ma, Min Zhang: PerSRV: Personalized Sticker Retrieval with Vision-Language Model. WWW 2025: 293-303
+
+介绍人：郝新丽
+日期：2025/09/25
+
+主要内容：
+
+这篇文章针对个性化表情包检索任务提出了一种新的方法，该任务（个性化表情包推荐）此前尚未得到充分研究。PerSRV是首个基于视觉语言模型（VLM）的个性化贴纸检索方法，其结构包含在线召回和排序过程，并辅以离线模块进行贴纸语义理解、效用评估和用户偏好建模。作者们在来自微信的大规模真实数据集上进行的大量实验表明，PerSRV的性能显著优于其他贴纸检索基线方法和基于VLM的方法。
+
+问题讨论：
+
+1、怎么实现个性化匹配？
+根据用户的历史使用记录，对用户的表情包进行聚类从而得出用户的个性化喜好风格，该模型会从检索出的表情包中，根据作者的个人喜好进行排名，从而实现个性化表情包推荐。
+
+2、Recall Score分数怎么计算的？有什么含义？
+Recall Score从两个方面衡量，一方面是语义匹配程度，另一方面是和用户的适配性，所以该分数综合评估了推荐性能。
+
+Takeaways：
+
+1、这篇论文利用多模态信息提取表情包语义信息；
+
+2、利用用户使用记录来实现对用户的个性化推荐。
+
 ### Ji S , Lu X , Liu M , et al . Community - based dynamic graph learning for popularity prediction [ C ]// Proceedings of the 29th ACM SIGKDD conference on knowledge discovery and data mining .2023:930-940.
 
 介绍人：汤文泰 日期：2025/10/09
